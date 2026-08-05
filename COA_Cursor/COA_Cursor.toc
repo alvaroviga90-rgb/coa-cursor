@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: COA Cursor
+## Notes: Un circulo y un halo de color vivo siguiendo al puntero, para no perderlo de vista.
+## Author: Vidales Valduerna
+## Version: 2.0
+## SavedVariables: COA_CursorDB
+## DefaultState: enabled
+
+COA_Cursor.lua
+COA_Options.lua

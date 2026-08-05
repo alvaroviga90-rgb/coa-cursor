@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="COA_CURSOR_TOGGLE" header="COA_CURSOR" category="COA Cursor">
+		COA_Cursor_ToggleAll()
+	</Binding>
+</Bindings>
