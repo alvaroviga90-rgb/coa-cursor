@@ -1,0 +1,17 @@
+# Empaquetados de release: se generan, no se versionan
+*.zip
+
+# Basura del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python de las herramientas
+__pycache__/
+*.pyc
+.venv/
+
+# Editores
+.vscode/
+.idea/
+*.swp
